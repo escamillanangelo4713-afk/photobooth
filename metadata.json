@@ -1,0 +1,8 @@
+
+{
+  "name": "Pro-Shot Photobooth",
+  "description": "A professional-grade longitudinal photobooth app designed for mobile and external cameras like DJI Osmo Action 4. Capture, print, and share your moments instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
